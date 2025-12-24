@@ -1,0 +1,27 @@
+POST https://node-do-zero-u2rl.onrender.com/usuarios
+Content-Type: application/json
+
+{
+    "name": "Usuario",
+    "iadde": 25,
+    "email.com": "usuario@gmail.com"
+}
+
+### 
+
+GET https://node-do-zero-u2rl.onrender.com/usuarios
+
+### 
+
+PUT https://node-do-zero-u2rl.onrender.com/usuarios/c6e5c3d0-4368-4ae1-b376-48fd78450852
+Content-Type: application/json
+
+{
+    "name": "UsuarioNovo",
+    "iadde": 25,
+    "email.com": "usuarioNovo@gmail.com"
+}
+
+###
+
+DELETE https://node-do-zero-u2rl.onrender.com/usuarios/dc2cb404-f626-4d64-9885-bf275797ad14
